@@ -12,6 +12,6 @@ Nói về khả năng chịu nước của em này thì không cần bàn cãi, 
 * Không chứa cồn
 
 **Nhược điểm:**
-* Là dòng kem vật lí vì thế kem có thể để lại vệt đốm trắng trên lỗ chân lông hoặc khiến da có màu trắng phấn nếu sơ ý dùng một lớp quá dày.
+* Là dòng kem vật lí vì thế kem có thể để lại vệt đốm trắng trên lỗ chân lông hoặc khiến da có màu trắng phấn nếu sơ ý dùng một lớp quá dày
 
 Nguồn: [https://gianghannah.com/kem-chong-nang-tot/](https://gianghannah.com/kem-chong-nang-tot/)
